@@ -10558,6 +10558,496 @@
           "description": "A single gateway to dozens of AI models (OpenAI, Anthropic, Google, Meta, Mistral...) through one REST API, with automatic fallback between providers. Several free models available; beyond that, usage-based billing depending on the chosen model. Well-documented SDK, an established service widely used by developers."
         }
       }
+    },
+    {
+      "slug": "janosov-gtfs-python-transit-stops",
+      "url": "https://www.youtube.com/watch?v=QQ5xpZ88bA4",
+      "type": "video",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "free",
+      "author": "Milan Janosov",
+      "publisher": "YouTube",
+      "license": null,
+      "formats": [
+        "video"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "transports-publics",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "GTFS in Python: Every Transit Stop on a Map",
+          "description": "Video tutorial (series “Milan's Data Stories”): read a GTFS public transport feed in Python and map every transit stop of a city."
+        },
+        "fr": {
+          "title": "GTFS en Python : tous les arrêts de transport sur une carte",
+          "description": "Tutoriel vidéo en anglais (série « Milan's Data Stories ») : lire un flux GTFS de transport public en Python et cartographier tous les arrêts d'une ville."
+        }
+      }
+    },
+    {
+      "slug": "janosov-public-transport-lines",
+      "url": "https://www.youtube.com/watch?v=GNSc02TpVTo",
+      "type": "video",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "free",
+      "author": "Milan Janosov",
+      "publisher": "YouTube",
+      "license": null,
+      "formats": [
+        "video"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "transports-publics",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Milan's Data Stories #007 - Public Transport Lines",
+          "description": "Video tutorial (series “Milan's Data Stories”): map the lines of a city's public transport network in Python."
+        },
+        "fr": {
+          "title": "Milan's Data Stories n° 7 : lignes de transport public",
+          "description": "Tutoriel vidéo en anglais (série « Milan's Data Stories ») : cartographier en Python les lignes du réseau de transport public d'une ville."
+        }
+      }
+    },
+    {
+      "slug": "janosov-public-transport-accessibility-python",
+      "url": "https://medium.com/data-science/public-transport-accessibility-in-python-dbdeee99f36f",
+      "type": "tutorial",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "freemium",
+      "author": "Milan Janosov",
+      "publisher": "Medium (TDS Archive)",
+      "license": null,
+      "formats": [
+        "web"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "transports-publics",
+        "accessibilite-urbaine",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Public Transport Accessibility in Python",
+          "description": "Written tutorial (2024): measure how accessible public transport is across a city by combining GTFS data with Python spatial analytics libraries. Member-only Medium story (free monthly reading quota)."
+        },
+        "fr": {
+          "title": "Accessibilité des transports publics en Python",
+          "description": "Tutoriel écrit (2024) : mesurer l'accessibilité des transports publics dans une ville en croisant des données GTFS et les bibliothèques d'analyse spatiale de Python. Article Medium réservé aux membres (quota de lecture gratuite mensuel)."
+        }
+      }
+    },
+    {
+      "slug": "janosov-transportation-patterns-gtfs",
+      "url": "https://medium.com/data-science/quantifying-transportation-patterns-using-gtfs-data-16ac3146678b",
+      "type": "tutorial",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "free",
+      "author": "Milan Janosov",
+      "publisher": "Medium (TDS Archive)",
+      "license": null,
+      "formats": [
+        "web"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "transports-publics",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Quantifying Transportation Patterns Using GTFS Data",
+          "description": "Written tutorial (2023): compare the public transport systems of four cities using GTFS feeds and Python network and spatial analysis tools."
+        },
+        "fr": {
+          "title": "Quantifier les dynamiques de transport à partir de données GTFS",
+          "description": "Tutoriel écrit (2023) : comparer les réseaux de transport public de quatre villes à partir de flux GTFS et d'outils Python d'analyse spatiale et de réseaux."
+        }
+      }
+    },
+    {
+      "slug": "janosov-defibrillators-urban-accessibility",
+      "url": "https://towardsdatascience.com/urban-accessibility-how-to-reach-defibrillators-on-time-c865d9194448/",
+      "type": "tutorial",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "free",
+      "author": "Milan Janosov",
+      "publisher": "Towards Data Science",
+      "license": null,
+      "formats": [
+        "web"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "accessibilite-urbaine",
+        "openstreetmap",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Urban Accessibility - How to Reach Defibrillators on Time",
+          "description": "Written tutorial (2023): combine walkability analysis on the OSM street network, open data on public defibrillator locations, global population data and Uber's H3 grid to estimate the share of residents within reach of a device in Budapest and Vienna."
+        },
+        "fr": {
+          "title": "Accessibilité urbaine : atteindre un défibrillateur à temps",
+          "description": "Tutoriel écrit (2023) : croiser une analyse de marchabilité sur le réseau de rues OSM, les données ouvertes sur l'emplacement des défibrillateurs publics, des données mondiales de population et la grille H3 d'Uber pour estimer la part des habitants à portée d'un appareil à Budapest et Vienne."
+        }
+      }
+    },
+    {
+      "slug": "janosov-nyc-subway-isochrone-animation",
+      "url": "https://www.youtube.com/watch?v=MFrDjbjnsPI",
+      "type": "video",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "free",
+      "author": "Milan Janosov",
+      "publisher": "YouTube",
+      "license": null,
+      "formats": [
+        "video"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "transports-publics",
+        "accessibilite-urbaine",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Mapping NYC Subway Accessibility - Isochrone Animation in Python",
+          "description": "Video tutorial (#30DayMapChallenge, day 7): compute walking isochrones around New York subway stations in Python and animate them."
+        },
+        "fr": {
+          "title": "Cartographier l'accessibilité du métro de New York : animation d'isochrones en Python",
+          "description": "Tutoriel vidéo en anglais (#30DayMapChallenge, jour 7) : calculer en Python les isochrones à pied autour des stations du métro new-yorkais et les animer."
+        }
+      }
+    },
+    {
+      "slug": "janosov-isochrones-python-walkability",
+      "url": "https://medium.com/data-science/isochrones-in-python-fe21814e5cb1",
+      "type": "tutorial",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "freemium",
+      "author": "Milan Janosov",
+      "publisher": "Medium (TDS Archive)",
+      "license": null,
+      "formats": [
+        "web"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "accessibilite-urbaine",
+        "openstreetmap",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Isochrones in Python - Highlighting Walkability Areas",
+          "description": "Written tutorial (2024): build isochrones, the areas reachable within a given walking time, from the OpenStreetMap street network in Python. Member-only Medium story (free monthly reading quota)."
+        },
+        "fr": {
+          "title": "Isochrones en Python : mettre en évidence les zones accessibles à pied",
+          "description": "Tutoriel écrit (2024) : construire en Python des isochrones, zones atteignables en un temps de marche donné, à partir du réseau de rues OpenStreetMap. Article Medium réservé aux membres (quota de lecture gratuite mensuel)."
+        }
+      }
+    },
+    {
+      "slug": "janosov-how-walkable-is-your-city",
+      "url": "https://www.youtube.com/watch?v=_RU8GlUbsk8",
+      "type": "video",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "free",
+      "author": "Milan Janosov",
+      "publisher": "YouTube",
+      "license": null,
+      "formats": [
+        "video"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "accessibilite-urbaine",
+        "openstreetmap",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "How Walkable Is Your City? Analyzing Urban Access with Python & OSM",
+          "description": "Video tutorial (#30DayMapChallenge, day 14): analyse walking access to urban amenities with Python and OpenStreetMap data."
+        },
+        "fr": {
+          "title": "Votre ville est-elle marchable ? Analyser l'accès urbain avec Python et OSM",
+          "description": "Tutoriel vidéo en anglais (#30DayMapChallenge, jour 14) : analyser l'accès à pied aux équipements urbains avec Python et les données OpenStreetMap."
+        }
+      }
+    },
+    {
+      "slug": "janosov-heat-vulnerability-manhattan",
+      "url": "https://milanjanosov.substack.com/p/heat-vulnerability-index-in-manhattan",
+      "type": "tutorial",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "free",
+      "author": "Milan Janosov",
+      "publisher": "Substack",
+      "license": null,
+      "formats": [
+        "web"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "climat",
+        "donnees-ouvertes",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Heat Vulnerability Index in Manhattan",
+          "description": "Code tutorial (#30DayMapChallenge, day 25): map NYC's Heat Vulnerability Index by ZIP code area together with building footprints in Manhattan, using pandas, GeoPandas and OSMnx with NYC Open Data."
+        },
+        "fr": {
+          "title": "Indice de vulnérabilité à la chaleur à Manhattan",
+          "description": "Tutoriel avec code (#30DayMapChallenge, jour 25) : cartographier l'indice de vulnérabilité à la chaleur de New York par zone de code postal avec les emprises de bâtiments de Manhattan, avec pandas, GeoPandas, OSMnx et les données ouvertes de NYC."
+        }
+      }
+    },
+    {
+      "slug": "janosov-clustering-urban-neighborhoods",
+      "url": "https://milanjanosov.substack.com/p/clustering-urban-neighborhoods",
+      "type": "tutorial",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "free",
+      "author": "Milan Janosov",
+      "publisher": "Substack",
+      "license": null,
+      "formats": [
+        "web"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "openstreetmap",
+        "visualisation",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Clustering Urban Neighborhoods",
+          "description": "Code tutorial (#30DayMapChallenge, day 16, choropleth): fetch Budapest's neighbourhoods from OpenStreetMap with OSMnx, classify them with mapclassify and draw a styled choropleth map."
+        },
+        "fr": {
+          "title": "Regrouper les quartiers d'une ville",
+          "description": "Tutoriel avec code (#30DayMapChallenge, jour 16, carte choroplèthe) : récupérer les quartiers de Budapest depuis OpenStreetMap avec OSMnx, les classer avec mapclassify et produire une carte choroplèthe soignée."
+        }
+      }
+    },
+    {
+      "slug": "janosov-topical-hot-spots-urban-areas",
+      "url": "https://milanjanosov.substack.com/p/identifying-topical-hot-spots-in",
+      "type": "tutorial",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "paid",
+      "author": "Milan Janosov",
+      "publisher": "Substack",
+      "license": null,
+      "formats": [
+        "web"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "openstreetmap",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Identifying Topical Hot Spots in Urban Areas",
+          "description": "Written tutorial (2025): a generic method to detect urban hot spots for a theme from OpenStreetMap points of interest with DBSCAN spatial clustering (scikit-learn). Reserved for paid Substack subscribers; only the beginning is free."
+        },
+        "fr": {
+          "title": "Repérer les points chauds thématiques en ville",
+          "description": "Tutoriel écrit (2025) : méthode générique pour détecter les points chauds urbains d'un thème à partir des points d'intérêt OpenStreetMap et du regroupement spatial DBSCAN (scikit-learn). Réservé aux abonnés payants du Substack ; seul le début est en accès libre."
+        }
+      }
+    },
+    {
+      "slug": "janosov-urban-green-equality-vienna",
+      "url": "https://towardsdatascience.com/assessing-urban-geen-inequality-using-viennas-open-data-portal-aa628e0237ad/",
+      "type": "tutorial",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "free",
+      "author": "Milan Janosov",
+      "publisher": "Towards Data Science",
+      "license": null,
+      "formats": [
+        "web"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "accessibilite-urbaine",
+        "donnees-ouvertes",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Assessing Urban Green Equality Using Vienna's Open Data Portal",
+          "description": "Written tutorial (2023): use Vienna's open data portal and Python to measure how access to green spaces varies across districts and relates to income."
+        },
+        "fr": {
+          "title": "Évaluer l'égalité d'accès aux espaces verts avec les données ouvertes de Vienne",
+          "description": "Tutoriel écrit (2023) : utiliser le portail de données ouvertes de Vienne et Python pour mesurer comment l'accès aux espaces verts varie selon les arrondissements et le revenu."
+        }
+      }
+    },
+    {
+      "slug": "janosov-livable-cities-urban-networks",
+      "url": "https://medium.com/@janosovm/livable-cities-urban-networks-a6d724638064",
+      "type": "tutorial",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "freemium",
+      "author": "Milan Janosov",
+      "publisher": "Medium",
+      "license": null,
+      "formats": [
+        "web"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "openstreetmap",
+        "visualisation",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Livable Cities' Urban Networks",
+          "description": "Written tutorial (2024): download and visualise the road networks of the world's most livable cities from OpenStreetMap in Python, with a design-oriented rendering. Member-only Medium story (free monthly reading quota)."
+        },
+        "fr": {
+          "title": "Les réseaux urbains des villes les plus agréables à vivre",
+          "description": "Tutoriel écrit (2024) : télécharger depuis OpenStreetMap et visualiser en Python les réseaux routiers des villes les plus agréables à vivre, avec un rendu soigné. Article Medium réservé aux membres (quota de lecture gratuite mensuel)."
+        }
+      }
+    },
+    {
+      "slug": "janosov-vienna-urban-fabric",
+      "url": "https://www.youtube.com/watch?v=tHaMi4iWXg0",
+      "type": "video",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "free",
+      "author": "Milan Janosov",
+      "publisher": "YouTube",
+      "license": null,
+      "formats": [
+        "video"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "visualisation",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Mapping Vienna's Urban Fabric - Urban Form Visualization in Python",
+          "description": "Video tutorial (#30DayMapChallenge, day 8): visualise Vienna's urban form (buildings and street pattern) in Python."
+        },
+        "fr": {
+          "title": "Cartographier le tissu urbain de Vienne : visualiser la forme urbaine en Python",
+          "description": "Tutoriel vidéo en anglais (#30DayMapChallenge, jour 8) : visualiser en Python la forme urbaine de Vienne (bâti et trame viaire)."
+        }
+      }
+    },
+    {
+      "slug": "janosov-manhattan-growth-timelapse",
+      "url": "https://www.youtube.com/watch?v=Pegd_mb28mY",
+      "type": "video",
+      "discipline": "geomatique",
+      "original_language": "en",
+      "level": "intermediate",
+      "access_cost": "free",
+      "author": "Milan Janosov",
+      "publisher": "YouTube",
+      "license": null,
+      "formats": [
+        "video"
+      ],
+      "topics": [
+        "analyse-urbaine",
+        "visualisation",
+        "donnees-ouvertes",
+        "python"
+      ],
+      "link_status": "ok",
+      "link_checked_at": "2026-12-09",
+      "translations": {
+        "en": {
+          "title": "Mapping Manhattan's Growth - Building Construction Time-lapse in Python",
+          "description": "Video tutorial (#30DayMapChallenge, day 6): animate the construction years of Manhattan's buildings as a time-lapse map in Python."
+        },
+        "fr": {
+          "title": "Cartographier la croissance de Manhattan : time-lapse des constructions en Python",
+          "description": "Tutoriel vidéo en anglais (#30DayMapChallenge, jour 6) : animer en Python, sous forme de carte time-lapse, les années de construction des bâtiments de Manhattan."
+        }
+      }
     }
   ],
   "topics": [
@@ -10903,6 +11393,30 @@
       "labels": {
         "fr": "APIs commerciales / non vérifiées",
         "en": "Commercial / unverified APIs"
+      }
+    },
+    {
+      "slug": "analyse-urbaine",
+      "discipline": "geomatique",
+      "labels": {
+        "fr": "Analyse urbaine",
+        "en": "Urban analytics"
+      }
+    },
+    {
+      "slug": "transports-publics",
+      "discipline": "geomatique",
+      "labels": {
+        "fr": "Transports publics (GTFS)",
+        "en": "Public transport (GTFS)"
+      }
+    },
+    {
+      "slug": "accessibilite-urbaine",
+      "discipline": "geomatique",
+      "labels": {
+        "fr": "Accessibilité et marchabilité",
+        "en": "Accessibility and walkability"
       }
     }
   ],
@@ -11360,6 +11874,34 @@
         "randomuser-api",
         "giphy-api",
         "pappers-api"
+      ]
+    },
+    {
+      "slug": "analyse-urbaine-python",
+      "title": {
+        "fr": "Analyse urbaine en Python (Milan Janosov)",
+        "en": "Urban analytics in Python (Milan Janosov)"
+      },
+      "description": {
+        "fr": "15 tutoriels Python (articles et vidéos, en anglais) de Milan Janosov : transports publics et GTFS, isochrones et marchabilité, accès aux défibrillateurs et aux espaces verts, vulnérabilité à la chaleur, points chauds OSM, forme urbaine et cartes animées. Outils récurrents : GeoPandas, OSMnx, H3, scikit-learn, matplotlib. Certains articles Medium sont réservés aux membres et un article Substack aux abonnés payants.",
+        "en": "15 Python tutorials (articles and videos, in English) by Milan Janosov: public transport and GTFS, isochrones and walkability, access to defibrillators and green spaces, heat vulnerability, OSM hot spots, urban form and animated maps. Recurring tools: GeoPandas, OSMnx, H3, scikit-learn, matplotlib. Some Medium stories are member-only and one Substack post is for paid subscribers."
+      },
+      "items": [
+        "janosov-gtfs-python-transit-stops",
+        "janosov-public-transport-lines",
+        "janosov-public-transport-accessibility-python",
+        "janosov-transportation-patterns-gtfs",
+        "janosov-defibrillators-urban-accessibility",
+        "janosov-nyc-subway-isochrone-animation",
+        "janosov-isochrones-python-walkability",
+        "janosov-how-walkable-is-your-city",
+        "janosov-heat-vulnerability-manhattan",
+        "janosov-clustering-urban-neighborhoods",
+        "janosov-topical-hot-spots-urban-areas",
+        "janosov-urban-green-equality-vienna",
+        "janosov-livable-cities-urban-networks",
+        "janosov-vienna-urban-fabric",
+        "janosov-manhattan-growth-timelapse"
       ]
     }
   ],
